@@ -2,8 +2,6 @@ const calculate = () => {
   let p = Number(document.getElementById("principal").value);
   let r = Number(document.getElementById("rate").value);
   let t = Number(document.getElementById("time").value);
-//   let simpleInterest = (p * r * t) / 100;
-//   let amount = p + simpleInterest;
 
   let simpleInterest = calculateSimpleInterest(p,r,t);
   let amount = calculatePayableAmount(p, simpleInterest);
@@ -24,4 +22,4 @@ const calculatePayableAmount = (p, i) => {
 }
 
 if (typeof module !== 'undefined')
-  module.exports = { calculateSimpleInterest, calculateTotalPayableAmount, calculate };
+  module.exports = { calculateSimpleInterest, calculatePayableAmount, calculate };
